@@ -12,3 +12,6 @@ ps：current process \
 -e（--all）：all proceesses \
 -f（--full-format）： UID（user ID）、PID（process ID）、PPID（parent process ID）etc \
 --forest: tree（similar to pstree）
+
+```
+```
