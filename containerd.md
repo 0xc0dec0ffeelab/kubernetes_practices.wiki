@@ -4,7 +4,6 @@
 
 ---
 
-
 ```sh
 ps -ef --forest
 ```
@@ -13,5 +12,10 @@ ps：current process \
 -f（--full-format）： UID（user ID）、PID（process ID）、PPID（parent process ID）etc \
 --forest: tree（similar to pstree）
 
+---
+
+```sh
+ctr task attach <namespace>/<container_id>
+ctr task attach <container_id> # in default namespace
 ```
-```
+attach currently  running container
