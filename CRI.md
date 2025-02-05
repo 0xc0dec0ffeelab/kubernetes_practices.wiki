@@ -1,0 +1,1 @@
+- [cri-dockerd](https://github.com/Mirantis/cri-dockerd) dockerd as a compliant Container Runtime Interface for Kubernetes
