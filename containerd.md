@@ -1,1 +1,2 @@
+- ctr  is the CLI (Command Line Interface) tool that comes with containerd
 - [nerdctl](https://github.com/containerd/nerdctl) contaiNERD CTL - Docker-compatible CLI for containerd
