@@ -1,0 +1,3 @@
+- [Scheduler code hierarchy overview](https://github.com/kubernetes/community/blob/master/contributors/devel/sig-scheduling/scheduling_code_hierarchy_overview.md)
+- [How does Kubernetes' scheduler work? @stackoverflow](https://stackoverflow.com/questions/28857993/how-does-kubernetes-scheduler-work)
+- [How does the Kubernetes scheduler work?](https://jvns.ca/blog/2017/07/27/how-does-the-kubernetes-scheduler-work/)
