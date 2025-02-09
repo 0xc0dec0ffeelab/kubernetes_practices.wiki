@@ -1,0 +1,1 @@
+-[Secret Store CSI Driver Tutorial | AWS Secrets Manager](https://www.youtube.com/watch?v=MTnQW9MxnRI)
