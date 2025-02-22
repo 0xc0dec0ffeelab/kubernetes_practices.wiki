@@ -1,0 +1,2 @@
+- `CRDs + Controllers = Operators` (roughly)
+- [operatorhub](https://operatorhub.io/) - a new home for the Kubernetes community to share Operators 
