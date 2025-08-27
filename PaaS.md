@@ -9,3 +9,6 @@
 * Backups: Create backups of application data and databases to a S3-compatible storage.
 * Cluster Support: Scale applications across multiple VPS nodes.
 * Persistent Storage: Cluster-wide persistent storage volumes for applications.
+
+
+[kubero](https://github.com/kubero-dev/kubero?tab=readme-ov-file) (A free and self-hosted PaaS alternative to Heroku / Netlify / Coolify / Vercel / Dokku / Portainer running on Kubernetes)
